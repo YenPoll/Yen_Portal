@@ -37,17 +37,17 @@ export const HERO = {
   qualifier: "B2B Sales · Latin America & the Caribbean · Bilingual (EN/ES)",
   valueLine: "Converting complexity into clarity.",
   bridge:
-    "I'm the bridge between headquarters and Latin American markets — I turn fragmented sales operations into systems that close business and keep customers coming back.",
+    "I'm the bridge between headquarters and international markets — I turn fragmented sales operations into systems that close business and keep customers coming back.",
   proof:
     "$26M+ in new business generated across Latin America, the Caribbean, EMEA and APAC. Forecast error cut from 18% to 6% across four countries.",
-  credibilityChips: ["United States", "Open to remote roles and regular travel across Latin America"],
+  credibilityChips: ["United States", "Open to remote roles and regular international travel"],
 } as const;
 
 export const ABOUT = {
   paragraphs: [
     "Revenue slows down when sales, operations, and channel partners pull in different directions. I've sat at every one of those tables.",
     "I've spent my career inside global B2B companies — industrial equipment, commercial LED lighting — as the person the sales team, headquarters, and the distributor network all come to. I've been the enabler, the analyst, the systems owner, and the closer. That cross-functional depth means I don't just bridge the gaps between those functions: I see them coming.",
-    "My focus is Latin America and the Caribbean. Across my career I've managed 40+ distributor, agent and enterprise accounts in Central America, South America and the Caribbean — typically two to three partners per country. I work with distributors, agents and enterprise accounts in Spanish and English, and I turn scattered data, unclear pricing, slow quotes and partners with no front door into systems people trust and use. Then revenue moves.",
+    "My focus has been Latin America, the Caribbean and Canada. Across my career I've managed 40+ distributor, agent and enterprise accounts in Central America, South America and the Caribbean — typically two to three partners per country. Behind those accounts, I've worked across a global network: headquarters in Germany, manufacturing plants, OEM suppliers in Europe, Asia and Brazil, and third-party logistics providers. I work with distributors, agents and enterprise accounts in Spanish and English, and I turn scattered data, unclear pricing, slow quotes and partners with no front door into systems people trust and use. Then revenue moves.",
     "I lead with questions, not pitches. I'm bilingual (EN/ES), based in the United States, and I'm looking for an in-house team that wants to grow its Latin American business.",
   ],
 } as const;
@@ -62,16 +62,29 @@ export const CAPABILITIES = [
       "Account growth: upsell, renewals and win-back",
       "Advocating for the customer inside the business",
       "Business reviews, product demos and tailored presentations",
+      "Bilingual customer service and customer experience (EN/ES)",
     ],
   },
   {
-    title: "Sales Operations & CRM",
+    title: "Consultative & Inside Sales",
+    subtitle: "I lead with questions, not pitches.",
+    items: [
+      "Consultative, discovery-led selling (Sandler-trained)",
+      "Converting inbound leads into closed business",
+      "New distributor and agent signings",
+      "Contract and pricing negotiation",
+      "Bilingual demos and training to remove buying hesitation",
+    ],
+  },
+  {
+    title: "Sales & Commercial Operations",
     subtitle: "The system of record that leadership actually trusts.",
     items: [
       "CRM administration & pipeline management (Salesforce)",
       "Sales forecasting & KPI reporting",
       "Data cleanup & process standardization",
       "Quote-to-cash & order management",
+      "Pricing, rebate and incentive program design",
     ],
   },
   {
@@ -95,6 +108,16 @@ export const CAPABILITIES = [
       "Six Sigma Green Belt process discipline",
     ],
   },
+  {
+    title: "Marketing & Product Marketing",
+    subtitle: "Clear products, consistent messaging, ready-to-sell channels.",
+    items: [
+      "Product marketing for global industrial equipment",
+      "Go-to-market strategy and channel messaging",
+      "Sales enablement collateral and bilingual training materials",
+      "Digital marketing analytics and inbound marketing (HubSpot)",
+    ],
+  },
 ] as const;
 
 export const RESULTS = [
@@ -106,6 +129,7 @@ export const RESULTS = [
   { value: "500+", label: "SKUs consolidated into one product platform", attribution: "Cross-functional PIM implementation" },
   { value: "120+", label: "users onboarded onto SAP ERP", attribution: "Bilingual adoption across 4 countries" },
   { value: "40+", label: "channel partners enabled", attribution: "Bilingual training & certification collateral" },
+  { value: "$175M+", label: "annual sales volume supported", attribution: "Affiliates in Canada, Mexico, Chile and Brazil, plus dealers across Latin America" },
 ] as const;
 
 export const RESULTS_VISIBLE_COUNT = 5;
@@ -126,6 +150,17 @@ export const CASE_STUDIES = [
       "I became the single point of contact for distributors and external sales agents. I built a structured process to convert inbound leads into closed sales, paired it with outbound effort and a segmented growth strategy (existing-account expansion, new-customer acquisition, inactive-account win-back), and designed a Salesforce pipeline dashboard backed by a three-month data cleanup.",
     result:
       "$12M+ in new business through distributor signings, agent contracts, enterprise renewals and referrals — including institutional accounts in sports infrastructure and public utilities across Mexico and Central America. Quote response times dropped 50%. Order errors dropped 60%.",
+  },
+  {
+    title: "The objection wasn't price",
+    company: "Cree Lighting USA LLC",
+    period: "2021–2025",
+    problem:
+      "Distributors across Latin America were slow to commit to orders. On the surface the hesitation looked like a pricing issue. Underneath it were technical specs, installation complexity and long lead times, and partners didn't feel confident they could deliver after the sale.",
+    whatIDid:
+      "I didn't push product. I used Sandler questioning to find the real concern behind each hesitation. For one distributor weighing a large order, it turned out to be fear of the installation itself, not the price. I gave bilingual demos and training to make installation simpler. I tracked every touchpoint in Salesforce to spot buying signals early. And I worked with product management and logistics to remove friction on lead times and delivery.",
+    result:
+      "Once the installation fear was gone, that distributor's order closed within the week. Across the region, deals moved faster and partner trust grew. This consultative approach was part of the $12M+ in new business I contributed at Cree.",
   },
   {
     title: "An ERP rollout that had to work in four countries",
@@ -150,6 +185,21 @@ export const CASE_STUDIES = [
       "Lead-to-quote conversion improved 20%, and the customer journey from discovery to close became measurably shorter and more consistent.",
   },
 ] as const;
+
+export const TESTIMONIALS: readonly { quote: string; name: string; role: string }[] = [
+  {
+    quote:
+      "Yennyfer has a very strong and diverse skill set. She has excellent cultural affinity. This is important as we deal with an increasingly global workplace where culture and local practices must be respected as we try and grow our businesses. She is a quick learner and has excellent capabilities in working in a fast paced, complex environment.",
+    name: "Christopher Barnard",
+    role: "Former President & CEO, Wacker Neuson Corporation",
+  },
+  {
+    quote:
+      "Yennyfer has shown an excellent capability to multi-task to help support a USD $180 million sales volume to our affiliates in Canada, Mexico, Chile and Brazil in addition to a dealer network throughout all other countries in Latin America.",
+    name: "Robert S. Phaneuf",
+    role: "Former VP International Sales, Wacker Neuson Corporation",
+  },
+];
 
 export const EXPERIENCE = [
   {
@@ -212,7 +262,7 @@ export const CERTIFICATIONS = [
 export const CONTACT_SECTION = {
   heading: "Let's talk",
   paragraphs: [
-    "I'm looking for an in-house role where I can grow B2B accounts in Latin America and the Caribbean — Account Management, Inside Sales, Channel or Sales Operations, with a company that sells something real.",
+    "I'm looking for an in-house role where I can grow B2B accounts in Latin America, the Caribbean and other international markets — Account Management, Inside Sales, Channel or Sales Operations, with a company that sells something real.",
     "If your revenue is leaking somewhere between headquarters and your Latin American customers, that's the problem I know how to fix.",
   ],
   resumeNote: "Resume available on request.",
