@@ -189,13 +189,13 @@ export const CASE_STUDIES = [
 export const TESTIMONIALS: readonly { quote: string; name: string; role: string }[] = [
   {
     quote:
-      "Yennyfer has a very strong and diverse skill set. She has excellent cultural affinity. This is important as we deal with an increasingly global workplace where culture and local practices must be respected as we try and grow our businesses. She is a quick learner and has excellent capabilities in working in a fast paced, complex environment.",
+      "She has focused on business and dealer development and has contributed to the rapid growth of our business in the region with sales reaching USD 175,000,000 in 2015. … Yennyfer is intelligent and supports this intellectual capability with very strong emotional intelligence skills in relating to and with people at all levels of the organization.",
     name: "Christopher Barnard",
     role: "Former President & CEO, Wacker Neuson Corporation",
   },
   {
     quote:
-      "Yennyfer has shown an excellent capability to multi-task to help support a USD $180 million sales volume to our affiliates in Canada, Mexico, Chile and Brazil in addition to a dealer network throughout all other countries in Latin America.",
+      "Yennyfer also worked hand in hand with the 5 Affiliate and Area Managers (and their teams) to provide the corporate support required by them to create and execute the achievement of the annual WNC (Wacker Neuson Corporation) sales budget. … Her affinity for Latin American culture has also been a valuable asset as we grow our business in this rapidly expanding market.",
     name: "Robert S. Phaneuf",
     role: "Former VP International Sales, Wacker Neuson Corporation",
   },
