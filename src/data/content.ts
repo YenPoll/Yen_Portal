@@ -40,7 +40,7 @@ export const HERO = {
     "I'm the bridge between headquarters and international markets — I turn fragmented sales operations into systems that close business and keep customers coming back.",
   proof:
     "$26M+ in new business generated across Latin America, the Caribbean, EMEA and APAC. Forecast error cut from 18% to 6% across four countries.",
-  credibilityChips: ["United States", "Open to remote roles and regular international travel"],
+  credibilityChips: ["United States", "Open to remote, hybrid or on-site roles and regular business travel"],
 } as const;
 
 export const ABOUT = {
